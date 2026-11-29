@@ -1,2 +1,19 @@
-# warranty_management
-warranty_management Contains 1- RestfulApI:{authentication,create} 2-security 3-views 4- models
+# Warranty Management
+
+Odoo warranty management module.
+
+## Contents
+
+- REST API: authentication and create endpoints
+- Security
+- Views
+- Models
+
+## Tech stack
+
+Odoo, Python, XML.
+
+## Author
+
+Ahmed Ashraf Elnaggar, Odoo Techno-Functional Developer.
+LinkedIn: https://www.linkedin.com/in/ahmed-el-naggar-665b9220a
